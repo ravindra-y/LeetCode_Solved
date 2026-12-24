@@ -19,10 +19,10 @@
 
 ### ⚡ Activity & Badges
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-253-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ravindra-y/)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-254-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ravindra-y/)
 [![Acceptance Rate](https://img.shields.io/badge/Acceptance-99.2%25-2DB55D?style=for-the-badge)](https://leetcode.com/u/ravindra-y/)
 [![Max Streak](https://img.shields.io/badge/Max%20Streak-57%20Days-FF4500?style=for-the-badge&logo=fire&logoColor=white)](https://leetcode.com/u/ravindra-y/)
-[![Current Streak](https://img.shields.io/badge/Current%20Streak-2%20Days-00D26A?style=for-the-badge&logo=fire&logoColor=white)](https://leetcode.com/u/ravindra-y/)
+[![Current Streak](https://img.shields.io/badge/Current%20Streak-3%20Days-00D26A?style=for-the-badge&logo=fire&logoColor=white)](https://leetcode.com/u/ravindra-y/)
 
 ---
 
@@ -34,7 +34,7 @@
 |:---:|:---|:---:|
 |  | Solve 100 problems | ✅ Unlocked |
 |  | Solve 250 problems | ✅ Unlocked |
-|  | Solve 500 problems | ⬜ In Progress (253/500) |
+|  | Solve 500 problems | ⬜ In Progress (254/500) |
 |  | Hit a 100-day streak | ⬜ In Progress (57/100) |
 |  | Master all patterns (DP, Graphs, Greedy, Backtracking, Trees) | ⬜ In Progress |
 |  | Reach LeetCode Knight badge |  Locked |
